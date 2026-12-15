@@ -2,12 +2,12 @@
   ㅤㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-<p align="center"><img src="https://files.catbox.moe/83g2dq.png" width="660px"/>
+<p align="center"><img src="https://files.catbox.moe/2pgngb.png" width="450px"/>
 <p align="center">
 ᨳ ㅤ𝑣ᧉ𝗂𝔩yn𝑒    ◌    𝗌ℎᧉ 𓏼 ℎᧉ 𓏼 𝖺𝔫𝑦   ◌   14𝑦𝑜 ㅤଓ
-<p align="center"><img src="https://file.garden/alBXw3vMmEB_85NM/195%20sin%20t%C3%ADtulo_20261105012448.png"  width="550px"/> </p>
-<p align="center"><img src="https://komarev.com/ghpvc/?username=arjunsingh27&label=‹𝟹&color=4b4355&style=flat" alt="arjunsingh27" width="60px"/> </p>
-<p align="center"><img src="https://file.garden/alBXw3vMmEB_85NM/195%20sin%20t%C3%ADtulo_20261105012519.png"  width="550px"/> </p>
+<p align="center"><img src="https://files.catbox.moe/2ea2g6.png"  width="530px"/> </p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=arjunsingh27&label=‹𝟹&color=394661&style=flat" alt="arjunsingh27" width="60px"/> </p>
+<p align="center"><img src="https://files.catbox.moe/8cbgxc.png"  width="450px"/> </p>
 ㅤㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
